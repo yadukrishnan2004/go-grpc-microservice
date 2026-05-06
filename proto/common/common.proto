@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package common;
+
+option go_package = "github.com/yadukrishnan2004/backend/proto/common";
+
+message Empty {}
+
+message Response {
+  string message = 1;
+}
+
+message IDRequest {
+  string id = 1;
+}
